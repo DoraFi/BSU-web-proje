@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom, #021b2b, #044b7a);
+    color: #fff;
+    overflow: hidden;
+}
+
+.snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 10px 10px, #ffffff 50%, transparent 50%),
+        radial-gradient(3px 3px at 50px 80px, #ffffff 50%, transparent 50%),
+        radial-gradient(2px 2px at 90px 20px, #ffffff 50%, transparent 50%);
+    background-size: 200px 200px;
+    animation: snowfall 15s linear infinite;
+    opacity: 0.7;
+}
+
+@keyframes snowfall {
+    0% {
+        transform: translateY(-100px);
+    }
+
+    100% {
+        transform: translateY(100px);
+    }
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+p {
+    font-size: 2rem;
+}
+
+h1, p {
+    text-align: center;
+}
